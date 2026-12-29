@@ -1,0 +1,5 @@
+This is a test in creating and editing files in vi.
+As this is my first time learning Linux, I will be creating projects as fast as possible and learn as quick as possible.
+My goal is to become a cloud engineer for international companies, retire my parents, and travell around Japan.
+
+Sincerly, Bernard
